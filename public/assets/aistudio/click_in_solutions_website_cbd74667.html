@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Click In Solutions — wholesale smartphones, refurbished mobiles and laptops, iPads, global products and device spare parts in Kolkata.">
+  <title>Click In Solutions | Wholesale Mobiles, Laptops & Electronics</title>
+  <style>
+    :root{--navy:#101b36;--blue:#2457d6;--cyan:#20b8c8;--ink:#172033;--muted:#637087;--paper:#f5f7fb;--line:#e5eaf2;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px;color:var(--navy);font-size:1.12rem}
+    .logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-weight:900}
+    .links{display:flex;align-items:center;gap:25px;font-size:.92rem;color:#46516a}.links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:var(--blue);color:white;font-weight:700;border:1px solid var(--blue);transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#1745bd}.btn.outline{background:transparent;color:var(--blue)}
+    .hero{background:radial-gradient(circle at 85% 20%,#284a9b 0,transparent 35%),linear-gradient(120deg,#101b36,#152b59);color:white;padding:92px 0 86px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}.eyebrow{color:#78e5eb;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.76rem}
+    h1{font-size:clamp(2.5rem,5vw,4.55rem);line-height:1.06;letter-spacing:-2px;margin:17px 0 20px;max-width:720px}
+    .hero p{font-size:1.12rem;color:#d4def2;max-width:620px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.hero .btn{background:var(--cyan);border-color:var(--cyan);color:#062638}.hero .btn.outline{background:transparent;color:white;border-color:#8294bd}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff2c;border-radius:24px;padding:28px;box-shadow:0 25px 70px #0003;backdrop-filter:blur(8px)}
+    .device-art{height:210px;border-radius:18px;background:linear-gradient(135deg,#dceaff,#a7dce6);display:flex;align-items:center;justify-content:center;gap:20px;overflow:hidden}
+    .phone{width:92px;height:170px;border:6px solid #15233d;border-radius:19px;background:linear-gradient(145deg,#4c7ce8,#1bb6c5);box-shadow:0 12px 25px #16284b55;position:relative}
+    .phone:before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:32px;height:5px;border-radius:5px;background:#15233d}
+    .laptop{width:170px;height:110px;border:7px solid #15233d;border-bottom-width:12px;border-radius:10px;background:linear-gradient(135deg,#6f8ff0,#21c1c5);position:relative}
+    .laptop:after{content:"";position:absolute;bottom:-19px;left:-18px;width:192px;height:8px;background:#15233d;border-radius:0 0 12px 12px}
+    .hero-card h3{margin:23px 0 5px}.hero-card p{font-size:.94rem;margin:0;color:#d6e2f5}
+    section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.kicker{color:var(--blue);font-size:.77rem;font-weight:850;letter-spacing:1.7px;text-transform:uppercase}
+    h2{font-size:clamp(2rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:10px 0 13px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;border:1px solid var(--line);border-radius:17px;background:white;box-shadow:0 8px 28px #14264a08}
+    .card-icon{width:47px;height:47px;border-radius:13px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem;margin-bottom:17px}
+    .card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .bands{background:var(--paper)}.band-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:30px}
+    .band{background:white;border:1px solid var(--line);border-radius:14px;padding:20px 10px;text-align:center}.band strong{display:block;font-size:1.55rem;color:var(--blue)}.band span{font-size:.88rem;color:var(--muted)}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.split-panel{background:linear-gradient(145deg,#edf4ff,#e6fbfc);padding:34px;border-radius:22px}
+    .split-panel h3{color:var(--navy);font-size:1.45rem;margin:0 0 12px}.checklist{padding:0;list-style:none;margin:22px 0 0}.checklist li{padding:8px 0;color:#43516b}.checklist li:before{content:"✓";color:#1399a8;font-weight:900;margin-right:10px}
+    .contact{background:var(--navy);color:white}.contact h2{color:white}.contact .section-head p{color:#c1cbe0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .contact-card{padding:28px;border:1px solid #ffffff25;background:#ffffff0b;border-radius:17px}.contact-card h3{margin:0 0 14px}.contact-card p,.contact-card a{color:#d2dced}.contact-card a:hover{color:#7ce8eb}
+    .contact-line{margin:13px 0}.small-label{display:block;color:#8fa3c7;text-transform:uppercase;letter-spacing:1px;font-size:.72rem;font-weight:800;margin-bottom:3px}
+    footer{background:#0a1329;color:#aab7d0;padding:24px 0;font-size:.87rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr}.hero{padding:68px 0}.hero-card{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}.band-grid{grid-template-columns:repeat(3,1fr)}.links{gap:13px}}
+    @media(max-width:620px){.wrap{width:min(100% - 30px,1160px)}.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:13px 0}.links{order:3;width:100%;justify-content:space-between;font-size:.82rem}.nav>.btn{padding:9px 12px;font-size:.83rem}.cards,.contact-grid{grid-template-columns:1fr}.band-grid{grid-template-columns:repeat(2,1fr)}section{padding:60px 0}h1{letter-spacing:-1.2px}.hero-card{padding:18px}.device-art{height:180px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">C</span><span>CLICK IN SOLUTIONS</span></a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#products">Products</a><a href="#categories">Grades</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="mailto:compnay@clickinsolutions.sbs">Contact Sales</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Technology sourcing • Wholesale • Retail</div>
+        <h1>Smart devices.<br>Smarter business.</h1>
+        <p>Click In Solutions supplies smartphones, refurbished devices, laptops, iPads, global products and spare parts — serving business buyers and individual customers from Kolkata.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">Explore Products</a>
+          <a class="btn outline" href="mailto:compnay@clickinsolutions.sbs">Enquire Now</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="device-art" aria-hidden="true"><div class="phone"></div><div class="laptop"></div></div>
+        <h3>From single pieces to wholesale</h3>
+        <p>Flexible sourcing for B2B, B2R and B2C requirements.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">About Click In Solutions</div>
+        <h2>Your electronics sourcing partner in Kolkata.</h2>
+        <p>Led by owner <strong>Debashis Mondal</strong>, Click In Solutions deals in wholesale and retail technology products. We work with a range of device categories and supply options to support businesses, resellers and individual buyers.</p>
+        <p>Our business details and Udyam registration information are provided below for customer reference.</p>
+      </div>
+      <div class="split-panel">
+        <h3>Flexible buying options</h3>
+        <p>Whether you need a single device or want to source in volume, connect with our team to discuss availability, condition, grade and pricing.</p>
+        <ul class="checklist">
+          <li>Wholesale and single-piece enquiries</li>
+          <li>New and refurbished device options</li>
+          <li>Mobile, laptop and Apple-related spare parts</li>
+          <li>Business and individual customer support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="bands">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">What we offer</div>
+        <h2>Products for every kind of buyer</h2>
+        <p>Explore our product categories and contact us for current stock, specifications, condition and quotations.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">📱</div><h3>Smartphones</h3><p>Wholesale smartphones and 4G/5G mobile phones for B2B, B2R and B2C buyers.</p></article>
+        <article class="card"><div class="card-icon">♻️</div><h3>Refurbished Devices</h3><p>Refurbished 4G and 5G smartphones and laptops, with grade and condition confirmed at enquiry.</p></article>
+        <article class="card"><div class="card-icon">💻</div><h3>Laptops & iPads</h3><p>Laptops, iPads and other computing devices for individual and business requirements.</p></article>
+        <article class="card"><div class="card-icon">🌐</div><h3>Global Products</h3><p>Selected global products sourced for customers. Ask us about availability and specifications.</p></article>
+        <article class="card"><div class="card-icon">📦</div><h3>Pre-owned & Box-to-Box</h3><p>Pre-owned (Prexo) and box-to-box product options, subject to stock and condition.</p></article>
+        <article class="card"><div class="card-icon">🛠️</div><h3>Spare Parts</h3><p>Spare parts for mobile phones, laptops and Apple devices.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Device grading</div>
+        <h2>S1 to S5 categories</h2>
+        <p>We offer products across S1, S2, S3, S4 and S5 categories. Grade definitions and condition can vary by product or stock lot, so please confirm the exact grading details with our team before purchase.</p>
+      </div>
+      <div class="band-grid">
+        <div class="band"><strong>S1</strong><span>Grade category</span></div>
+        <div class="band"><strong>S2</strong><span>Grade category</span></div>
+        <div class="band"><strong>S3</strong><span>Grade category</span></div>
+        <div class="band"><strong>S4</strong><span>Grade category</span></div>
+        <div class="band"><strong>S5</strong><span>Grade category</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bands">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Our customers</div>
+        <h2>One sourcing destination. Multiple buying channels.</h2>
+        <p>We cater to B2B, B2R and B2C requirements, from bulk wholesale enquiries to individual single-piece purchases.</p>
+      </div>
+      <div class="split-panel">
+        <h3>Marketplace association</h3>
+        <p>Click In Solutions describes its business as a CLT partner in the Flipkart and Amazon ecosystem. Please contact us for details about the scope of this association.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Get in touch</div>
+        <h2>Let’s discuss your requirement.</h2>
+        <p>For product availability, wholesale rates, single-piece orders, careers and other enquiries, contact the appropriate email address below.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Sales & general enquiries</h3>
+          <div class="contact-line"><span class="small-label">Email</span><a href="mailto:compnay@clickinsolutions.sbs">compnay@clickinsolutions.sbs</a></div>
+          <div class="contact-line"><span class="small-label">Business address</span><p>15B Mansatala Row, Kidderpore,<br>Kolkata, West Bengal 700023, India</p></div>
+          <div class="contact-line"><span class="small-label">Owner</span><p>Debashis Mondal</p></div>
+          <a class="btn" href="mailto:compnay@clickinsolutions.sbs?subject=Product%20Enquiry">Email Sales</a>
+        </div>
+        <div class="contact-card">
+          <h3>Careers & company details</h3>
+          <div class="contact-line"><span class="small-label">Careers</span><a href="mailto:career@clickinsolutions.sbs">career@clickinsolutions.sbs</a></div>
+          <div class="contact-line"><span class="small-label">Udyam registration number</span><p>UDYAM-WB-18-0229765</p></div>
+          <div class="contact-line"><span class="small-label">Find our location</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=15B+Mansatala+Row%2C+Kidderpore%2C+Kolkata%2C+West+Bengal+700023">Open address in Google Maps ↗</a></div>
+          <a class="btn outline" href="mailto:career@clickinsolutions.sbs">Contact Careers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-row"><span>© <span id="year">2026</span> Click In Solutions. All rights reserved.</span><span>Kolkata, West Bengal, India</span></div>
+</footer>
+</body>
+</html>

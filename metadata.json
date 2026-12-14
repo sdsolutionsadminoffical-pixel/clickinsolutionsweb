@@ -1,0 +1,6 @@
+{
+  "name": "Click In Solutions",
+  "description": "Wholesale smartphones, refurbished mobiles and laptops, iPads, global products, and device spare parts in Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

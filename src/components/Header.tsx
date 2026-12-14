@@ -13,24 +13,35 @@ const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ];
 
+const LOGO_IMAGE =
+  '/assets/aistudio/Gemini_Generated_Image_2ogc7r2ogc7r2ogc_531d8255.png';
+
 export function Header({ onContactClick }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [logoFailed, setLogoFailed] = useState(false);
 
   return (
     <header className="sticky top-0 z-30 border-b border-[#e5eaf2] bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1160px] items-center justify-between gap-8 px-5 sm:px-6">
-        {/* Zone 1: Single-line brand wordmark */}
+        {/* Zone 1: Single-line brand logo */}
         <a
           href="#home"
-          className="flex shrink-0 items-center gap-2.5 whitespace-nowrap font-[family-name:var(--font-display)] text-[1.0625rem] font-extrabold tracking-tight text-[#101b36] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2457d6]"
+          aria-label={COMPANY_INFO.name}
+          className="flex shrink-0 items-center whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2457d6]"
         >
-          <span
-            aria-hidden="true"
-            className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-[#2457d6] to-[#17a5b5] text-sm font-extrabold text-white"
-          >
-            C
-          </span>
-          <span>{COMPANY_INFO.name}</span>
+          {logoFailed ? (
+            <span className="font-[family-name:var(--font-display)] text-[1.0625rem] font-extrabold tracking-tight text-[#101b36]">
+              {COMPANY_INFO.name}
+            </span>
+          ) : (
+            <img
+              src={LOGO_IMAGE}
+              alt={COMPANY_INFO.name}
+              referrerPolicy="no-referrer"
+              onError={() => setLogoFailed(true)}
+              className="h-10 w-auto object-contain mix-blend-multiply sm:h-11"
+            />
+          )}
         </a>
 
         {/* Zone 2: Concise single-line navigation links */}
